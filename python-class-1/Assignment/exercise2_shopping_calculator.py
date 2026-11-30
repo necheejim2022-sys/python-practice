@@ -5,7 +5,7 @@ laptop = 450000
 phone = 300000
 headphones = 50000
 
-#Total cost of Procucts
+#Total cost of Prodadducts
 total = (laptop + phone + headphones)
 
 # difference between the Price of Laptop and Phone

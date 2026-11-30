@@ -28,3 +28,4 @@ I used the type() function to display the data type of each variable.
 
 ## How to Run
 Run each Python file to see the results.
+
